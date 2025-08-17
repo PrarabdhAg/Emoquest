@@ -1,0 +1,34 @@
+[
+    {
+        "total_evades": 0,
+        "average_reaction_latency": 0.017596982758620146,
+        "safe_area_time": 6329.999999999859,
+        "total_time": 23.45,
+        "safe_area_percentage": 26993.60341151326
+    },
+    {
+        "mean_reaction_time": 0.22433915138244628,
+        "std_reaction_time": 0.3841208893928545,
+        "fast_clicks_under_150ms": 22,
+        "premature_clicks": 0,
+        "impulsivity_index": 2.75,
+        "misclicks_per_minute": 0.0,
+        "click_accuracy_ratio": 1.0,
+        "mean_click_distance": 456.02583154157213,
+        "reaction_time_curve": [
+            0.22433915138244628
+        ],
+        "startled_responses_count": 8,
+        "max_false_positive_streak": 0,
+        "predicted_behavior": "Focused"
+    },
+    {
+        "analysis_time": "2025-07-08T11:05:20.377122",
+        "avg_intensity_dB": -3.0,
+        "avg_confidence_percent": 54.73,
+        "rage_detected": true,
+        "total_entries": 11,
+        "intensity_threshold": -6.2,
+        "confidence_threshold": 45
+    }
+]

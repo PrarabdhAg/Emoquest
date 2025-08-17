@@ -1,0 +1,68 @@
+[
+  {
+    "timestamp": 1751952770.937986,
+    "word": "right",
+    "intensity_dB": -6.392302812340801,
+    "confidence": 45
+  },
+  {
+    "timestamp": 1751952779.385062,
+    "word": "attack",
+    "intensity_dB": -6.406185410457606,
+    "confidence": 55
+  },
+  {
+    "timestamp": 1751952786.029585,
+    "word": "attack",
+    "intensity_dB": -6.396925416024656,
+    "confidence": 50
+  },
+  {
+    "timestamp": 1751952789.1071177,
+    "word": "jump",
+    "intensity_dB": -6.396925416024656,
+    "confidence": 75
+  },
+  {
+    "timestamp": 1751952796.2715611,
+    "word": "attack",
+    "intensity_dB": -6.396925416024656,
+    "confidence": 46
+  },
+  {
+    "timestamp": 1751952806.7573993,
+    "word": "left",
+    "intensity_dB": -6.401552945227667,
+    "confidence": 44
+  },
+  {
+    "timestamp": 1751952820.5891473,
+    "word": "jump",
+    "intensity_dB": -6.189219462370489,
+    "confidence": 75
+  },
+  {
+    "timestamp": 1751952828.2701666,
+    "word": "attack",
+    "intensity_dB": -6.360081625440563,
+    "confidence": 50
+  },
+  {
+    "timestamp": 1751952833.6388872,
+    "word": "jump",
+    "intensity_dB": -6.378464449828392,
+    "confidence": 50
+  },
+  {
+    "timestamp": 1751952837.7587776,
+    "word": "attack",
+    "intensity_dB": 30.7271141067637,
+    "confidence": 45
+  },
+  {
+    "timestamp": 1751952841.8298378,
+    "word": "attack",
+    "intensity_dB": -6.401552945227667,
+    "confidence": 67
+  }
+]
